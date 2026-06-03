@@ -1,27 +1,26 @@
-# Python
-venv/
-.venv/
+# Environment variables
+.env
+*.env
+.flaskenv
+
+# Python cache
 __pycache__/
 *.pyc
 
-# Environment files
-.env
+# Virtual environments
+venv/
+env/
 
-# VS Code
+# IDE files
 .vscode/
+.idea/
 
 # Logs
 *.log
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage files
 .coverage
-.pytest_cache/
+htmlcov/
 
-# Flask env
-.flaskenv
-
-.idea/
+# OS files
+.DS_Storegit 
